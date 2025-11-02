@@ -62,7 +62,7 @@ FORMAT_RE = re.compile(r"^<think>.*?</think><answer>.*?</answer>$", re.DOTALL)
 
 @dataclass
 class GRPOConfig:
-    MODEL_NAME: str = "Qwen/Qwen2.5-0.5B"
+    MODEL_NAME: str = "Qwen/Qwen2.5-7B"
     MAX_NEW_TOKENS: int = 512
     MAX_INPUT_TOKENS: int = 400
     TEMPERATURE: float = 0.7
